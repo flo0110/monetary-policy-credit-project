@@ -102,7 +102,8 @@ are not required by the pasted assignment plan.
    reject the investment thesis. Leave performance claims for the empirical team.
 
 Write in [report/02_economic_framework.md](../report/02_economic_framework.md) using the
-GitHub pencil button, commit the edits, and send the group the commit link. Aim for the
+GitHub pencil button, or copy the outline into the repository’s `person 2` folder for your own contribution.
+Commit the edits and send the group the commit link. Aim for the
 approximately three report pages allocated in the group plan. Cite the sources listed
 in [SOURCES.md](SOURCES.md); the available material did not include the original rubric,
 proposal or professor's feedback, so verify those documents with the group.
