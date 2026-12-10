@@ -1,0 +1,25 @@
+check,status,detail
+Unique event dates,PASS,142 events
+Unique sorted market dates,PASS,4260 common sessions
+Positive complete ETF prices,PASS,Both ETFs required on each retained session
+Entry follows announcement,PASS,No announcement-day returns included
+Controls precede announcement,PASS,Two-session lag applied before pre-event sampling
+1-session exit dates,PASS,142 observed windows
+HYG 1-session return arithmetic,PASS,Recomputed from exported source prices
+IEI 1-session return arithmetic,PASS,Recomputed from exported source prices
+2-session exit dates,PASS,142 observed windows
+HYG 2-session return arithmetic,PASS,Recomputed from exported source prices
+IEI 2-session return arithmetic,PASS,Recomputed from exported source prices
+3-session exit dates,PASS,142 observed windows
+HYG 3-session return arithmetic,PASS,Recomputed from exported source prices
+IEI 3-session return arithmetic,PASS,Recomputed from exported source prices
+4-session exit dates,PASS,142 observed windows
+HYG 4-session return arithmetic,PASS,Recomputed from exported source prices
+IEI 4-session return arithmetic,PASS,Recomputed from exported source prices
+5-session exit dates,PASS,142 observed windows
+HYG 5-session return arithmetic,PASS,Recomputed from exported source prices
+IEI 5-session return arithmetic,PASS,Recomputed from exported source prices
+Pre-event controls complete,PASS,"{""VIX_lag2"": 0, ""DGS2_lag2"": 0, ""DGS5_lag2"": 0, ""DGS10_lag2"": 0, ""DFF_lag2"": 0}"
+Requested event cutoff covered,WARN,Source ends 2026-10-28; requested cutoff 2026-12-09. No events invented after source coverage.
+All events classified,WARN,10 unclassified; excluded only from common classified analysis sample
+All five-session windows complete,PASS,142 observed five-session windows; 132 also classified

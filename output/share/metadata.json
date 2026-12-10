@@ -1,0 +1,92 @@
+{
+  "sample_requested": [
+    "2010-01-01",
+    "2026-12-09"
+  ],
+  "event_range": [
+    "2010-01-27",
+    "2026-10-28"
+  ],
+  "market_range": [
+    "2010-01-04",
+    "2026-12-09"
+  ],
+  "n_events": 142,
+  "n_eligible_5d": 132,
+  "n_market_days": 4260,
+  "workbook_sha256": "2b91297c42cf692dd74f65eabf7ee97f81d452676e23fa02edb222bfa60f0d0a",
+  "retrieved_or_processed_utc": "2026-12-10T04:21:33.521739+00:00",
+  "control_missing_counts": {
+    "VIX": 0,
+    "VIX_lag2": 2,
+    "VIX_observation_date_lag2": 2,
+    "DGS2": 0,
+    "DGS2_lag2": 2,
+    "DGS2_observation_date_lag2": 2,
+    "DGS5": 0,
+    "DGS5_lag2": 2,
+    "DGS5_observation_date_lag2": 2,
+    "DGS10": 0,
+    "DGS10_lag2": 2,
+    "DGS10_observation_date_lag2": 2,
+    "DFF": 0,
+    "DFF_lag2": 2,
+    "DFF_observation_date_lag2": 2
+  },
+  "entry_rule": "next common trading session adjusted open; h-day exit at hth session adjusted close",
+  "source_sheet": "Monetary Events",
+  "hedge_ratio": "not supplied; historical duration research belongs to Person 4",
+  "used_cached_raw_files": true,
+  "raw_file_modified_utc": {
+    "DGS10.csv": "2026-12-10T04:18:53.533822060+00:00",
+    "DGS2.csv": "2026-12-10T04:18:53.115710497+00:00",
+    "DGS5.csv": "2026-12-10T04:18:54.018626928+00:00",
+    "USMPD.xlsx": "2026-12-10T04:13:15.961760759+00:00",
+    "HYG_adjusted.csv": "2026-12-10T04:15:50.141745806+00:00",
+    "DFF.csv": "2026-12-10T04:18:51.059763670+00:00",
+    "IEI_adjusted.csv": "2026-12-10T04:15:50.579223871+00:00",
+    "VIXCLS.csv": "2026-12-10T04:17:51.666821480+00:00"
+  },
+  "yield_change_units": "percentage points; multiply by 100 for basis points",
+  "equity_change_units": "percent; divide by 100 for decimal returns",
+  "forward_return_units": "decimal",
+  "source_urls": {
+    "USMPD": "https://www.frbsf.org/wp-content/uploads/USMPD.xlsx",
+    "ETFs": "https://finance.yahoo.com/",
+    "VIXCLS": "https://fred.stlouisfed.org/series/VIXCLS",
+    "DGS2": "https://fred.stlouisfed.org/series/DGS2",
+    "DGS5": "https://fred.stlouisfed.org/series/DGS5",
+    "DGS10": "https://fred.stlouisfed.org/series/DGS10",
+    "DFF": "https://fred.stlouisfed.org/series/DFF"
+  },
+  "package_versions": {
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "openpyxl": "3.1.5",
+    "requests": "2.34.2",
+    "yfinance": "1.8.0"
+  },
+  "panel_missing_controls": {
+    "VIX_lag2": 0,
+    "DGS2_lag2": 0,
+    "DGS5_lag2": 0,
+    "DGS10_lag2": 0,
+    "DFF_lag2": 0
+  },
+  "omitted_variables": {
+    "UNRATE": "Monthly observation dates are not release dates; requires vintage/release alignment.",
+    "HY_OAS": "ICE/FRED redistribution restrictions and three-year history limit; obtain separately with permission.",
+    "hedge_ratio": "Historical durations must be sourced by Person 4."
+  },
+  "raw_file_sha256": {
+    "DGS10.csv": "e802347d2b4761baba1a0c6945c63b75c30fd2769c2fde0701a33d7c3662406e",
+    "DGS2.csv": "75cf5baa50ddba71edcc4f718839d8bf0ecd1ce65130a8375ed054da207e7fa8",
+    "DGS5.csv": "88152cdc952a43470e0470b79ad6aba905762c707046692da9eede450b897c77",
+    "USMPD.xlsx": "2b91297c42cf692dd74f65eabf7ee97f81d452676e23fa02edb222bfa60f0d0a",
+    "HYG_adjusted.csv": "915e295f27c06f2ae2614a3868f810373a8db02eda3ecc5bc3395729db256364",
+    "DFF.csv": "98384b569133f798b2e4e369dd68d95e7454c774118174a34edb86ac07b5d71c",
+    "IEI_adjusted.csv": "0241648d025beb8c780401b81e6ff9b7d565a66d0bf78227b147c08a86f18bef",
+    "VIXCLS.csv": "02519b8e64be42be5c0311bebfbdfee82802f6ef1da3bfde20f6f22d82becb26"
+  },
+  "quality_status": "PASS with warnings"
+}

@@ -1,0 +1,71 @@
+file,column,dtype,units,definition
+events.csv,event_date,datetime64[us],date,FOMC communication calendar date in Eastern Time.
+events.csv,yield_change,float64,percentage points,USMPD UST2Y change over the Monetary Events window. Multiply by 100 for basis points.
+events.csv,equity_change,float64,percent,USMPD SP500 return over the same event window. Divide by 100 for decimal.
+events.csv,source_datetime,str,Eastern Time timestamp,Original USMPD event timestamp; not an execution price timestamp.
+events.csv,source_sep,int64,0/1,USMPD Summary of Economic Projections indicator.
+events.csv,source_unscheduled,int64,0/1,USMPD unscheduled meeting/conference-call indicator.
+events.csv,source_pc,int64,0/1,USMPD Chair press-conference indicator.
+events.csv,shock_type,str,category,Sign-based proxy; see PERSON_2_START_HERE.md. Zero/missing input is unclassified.
+events.csv,signal,int64,integer,"+1 proposed long credit, -1 proposed short credit, 0 unclassified. Hypothesis, not an estimated result."
+market_data.csv,date,datetime64[us],date,Common HYG/IEI trading-session date.
+market_data.csv,HYG_open,float64,adjusted USD/share,Yahoo auto_adjust=True open or close; distributions and splits reflected in adjustment factors.
+market_data.csv,HYG_price,float64,adjusted USD/share,Yahoo auto_adjust=True open or close; distributions and splits reflected in adjustment factors.
+market_data.csv,IEI_open,float64,adjusted USD/share,Yahoo auto_adjust=True open or close; distributions and splits reflected in adjustment factors.
+market_data.csv,IEI_price,float64,adjusted USD/share,Yahoo auto_adjust=True open or close; distributions and splits reflected in adjustment factors.
+market_data.csv,HYG_return,float64,decimal,Simple adjusted close-to-close daily return. First session has no prior return.
+market_data.csv,IEI_return,float64,decimal,Simple adjusted close-to-close daily return. First session has no prior return.
+market_data.csv,VIX,float64,index points,"FRED VIXCLS daily level, backward matched within seven calendar days."
+market_data.csv,VIX_lag2,float64,same as VIX,"Daily control lagged two common ETF sessions; conservative timing proxy, not vintage data."
+market_data.csv,VIX_observation_date_lag2,str,date,Underlying FRED observation date for the lagged value; not a verified release timestamp.
+market_data.csv,DGS2,float64,percent per annum,FRED two-year constant-maturity Treasury yield.
+market_data.csv,DGS2_lag2,float64,same as DGS2,"Daily control lagged two common ETF sessions; conservative timing proxy, not vintage data."
+market_data.csv,DGS2_observation_date_lag2,str,date,Underlying FRED observation date for the lagged value; not a verified release timestamp.
+market_data.csv,DGS5,float64,percent per annum,FRED five-year constant-maturity Treasury yield.
+market_data.csv,DGS5_lag2,float64,same as DGS5,"Daily control lagged two common ETF sessions; conservative timing proxy, not vintage data."
+market_data.csv,DGS5_observation_date_lag2,str,date,Underlying FRED observation date for the lagged value; not a verified release timestamp.
+market_data.csv,DGS10,float64,percent per annum,FRED ten-year constant-maturity Treasury yield.
+market_data.csv,DGS10_lag2,float64,same as DGS10,"Daily control lagged two common ETF sessions; conservative timing proxy, not vintage data."
+market_data.csv,DGS10_observation_date_lag2,str,date,Underlying FRED observation date for the lagged value; not a verified release timestamp.
+market_data.csv,DFF,float64,percent per annum,FRED effective federal funds rate.
+market_data.csv,DFF_lag2,float64,same as DFF,"Daily control lagged two common ETF sessions; conservative timing proxy, not vintage data."
+market_data.csv,DFF_observation_date_lag2,str,date,Underlying FRED observation date for the lagged value; not a verified release timestamp.
+event_panel.csv,event_date,datetime64[us],date,FOMC communication calendar date in Eastern Time.
+event_panel.csv,yield_change,float64,percentage points,USMPD UST2Y change over the Monetary Events window. Multiply by 100 for basis points.
+event_panel.csv,equity_change,float64,percent,USMPD SP500 return over the same event window. Divide by 100 for decimal.
+event_panel.csv,source_datetime,str,Eastern Time timestamp,Original USMPD event timestamp; not an execution price timestamp.
+event_panel.csv,source_sep,int64,0/1,USMPD Summary of Economic Projections indicator.
+event_panel.csv,source_unscheduled,int64,0/1,USMPD unscheduled meeting/conference-call indicator.
+event_panel.csv,source_pc,int64,0/1,USMPD Chair press-conference indicator.
+event_panel.csv,shock_type,str,category,Sign-based proxy; see PERSON_2_START_HERE.md. Zero/missing input is unclassified.
+event_panel.csv,signal,int64,integer,"+1 proposed long credit, -1 proposed short credit, 0 unclassified. Hypothesis, not an estimated result."
+event_panel.csv,entry_date,datetime64[us],date,First common ETF trading session strictly after event_date.
+event_panel.csv,control_asof_date,datetime64[us],date,Last common ETF trading session strictly before event_date; controls sampled here after lagging.
+event_panel.csv,VIX_lag2,float64,same as VIX,"Daily control lagged two common ETF sessions; conservative timing proxy, not vintage data."
+event_panel.csv,VIX_observation_date_lag2,str,date,Underlying FRED observation date for the lagged value; not a verified release timestamp.
+event_panel.csv,DGS2_lag2,float64,same as DGS2,"Daily control lagged two common ETF sessions; conservative timing proxy, not vintage data."
+event_panel.csv,DGS2_observation_date_lag2,str,date,Underlying FRED observation date for the lagged value; not a verified release timestamp.
+event_panel.csv,DGS5_lag2,float64,same as DGS5,"Daily control lagged two common ETF sessions; conservative timing proxy, not vintage data."
+event_panel.csv,DGS5_observation_date_lag2,str,date,Underlying FRED observation date for the lagged value; not a verified release timestamp.
+event_panel.csv,DGS10_lag2,float64,same as DGS10,"Daily control lagged two common ETF sessions; conservative timing proxy, not vintage data."
+event_panel.csv,DGS10_observation_date_lag2,str,date,Underlying FRED observation date for the lagged value; not a verified release timestamp.
+event_panel.csv,DFF_lag2,float64,same as DFF,"Daily control lagged two common ETF sessions; conservative timing proxy, not vintage data."
+event_panel.csv,DFF_observation_date_lag2,str,date,Underlying FRED observation date for the lagged value; not a verified release timestamp.
+event_panel.csv,HYG_entry_open,float64,adjusted USD/share,"Distribution/split-adjusted open on entry_date; synthetic adjusted price, not a historical order fill."
+event_panel.csv,HYG_fwd_1d,float64,decimal,Adjusted close at exit / adjusted entry open - 1; not a close-to-close event return.
+event_panel.csv,exit_date_1d,datetime64[us],date,"Close of holding session h, counting entry session as session 1."
+event_panel.csv,HYG_fwd_2d,float64,decimal,Adjusted close at exit / adjusted entry open - 1; not a close-to-close event return.
+event_panel.csv,exit_date_2d,datetime64[us],date,"Close of holding session h, counting entry session as session 1."
+event_panel.csv,HYG_fwd_3d,float64,decimal,Adjusted close at exit / adjusted entry open - 1; not a close-to-close event return.
+event_panel.csv,exit_date_3d,datetime64[us],date,"Close of holding session h, counting entry session as session 1."
+event_panel.csv,HYG_fwd_4d,float64,decimal,Adjusted close at exit / adjusted entry open - 1; not a close-to-close event return.
+event_panel.csv,exit_date_4d,datetime64[us],date,"Close of holding session h, counting entry session as session 1."
+event_panel.csv,HYG_fwd_5d,float64,decimal,Adjusted close at exit / adjusted entry open - 1; not a close-to-close event return.
+event_panel.csv,exit_date_5d,datetime64[us],date,"Close of holding session h, counting entry session as session 1."
+event_panel.csv,IEI_entry_open,float64,adjusted USD/share,"Distribution/split-adjusted open on entry_date; synthetic adjusted price, not a historical order fill."
+event_panel.csv,IEI_fwd_1d,float64,decimal,Adjusted close at exit / adjusted entry open - 1; not a close-to-close event return.
+event_panel.csv,IEI_fwd_2d,float64,decimal,Adjusted close at exit / adjusted entry open - 1; not a close-to-close event return.
+event_panel.csv,IEI_fwd_3d,float64,decimal,Adjusted close at exit / adjusted entry open - 1; not a close-to-close event return.
+event_panel.csv,IEI_fwd_4d,float64,decimal,Adjusted close at exit / adjusted entry open - 1; not a close-to-close event return.
+event_panel.csv,IEI_fwd_5d,float64,decimal,Adjusted close at exit / adjusted entry open - 1; not a close-to-close event return.
+event_panel.csv,eligible_5d,bool,boolean,Classified event with observed HYG and IEI five-session outcomes.
